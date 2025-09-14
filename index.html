@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MeoVatTools — Công cụ & Mẹo PDF + AI</title>
+  <meta name="description" content="Công cụ miễn phí: chuyển đổi, nén PDF, công cụ văn bản và mẹo AI cho học sinh. Bắt đầu miễn phí, dễ dùng.">
+  <meta name="keywords" content="pdf, pdf to word, nén pdf, meo vat, ai, chatgpt, công cụ online">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo="> 
+  <style>
+    /* Simple clean style - responsive */
+    :root{--bg:#f7f8fb;--card:#fff;--accent:#0ea5a4;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#0f172a}
+    .container{max-width:1000px;margin:20px auto;padding:18px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;background:linear-gradient(135deg,#10b981,#06b6d4);border-radius:8px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:14px;color:var(--muted);text-decoration:none}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:20px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(8,15,25,0.06)}
+    h1{margin:0 0 8px 0;font-size:22px}
+    p.lead{margin:0;color:var(--muted)}
+    .tool-list{display:grid;gap:12px}
+    .tool{padding:12px;border-radius:10px;border:1px solid #eee;display:flex;justify-content:space-between;align-items:center}
+    .btn{background:var(--accent);color:white;padding:8px 12px;border-radius:8px;text-decoration:none}
+    main{margin-top:18px;display:grid;grid-template-columns:1fr 320px;gap:18px}
+    article.post{margin-bottom:12px}
+    h2{font-size:18px;margin:0 0 8px}
+    .muted{color:var(--muted);font-size:14px}
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px}
+    /* Tools UI */
+    label{display:block;font-weight:600;margin:8px 0}
+    input[type='file']{display:block}
+    textarea{width:100%;min-height:120px;padding:8px;border-radius:8px;border:1px solid #ddd}
+    @media(max-width:880px){.hero{grid-template-columns:1fr} main{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">M</div>
+        <div>
+          <div style="font-weight:700">MeoVatTools</div>
+          <div class="muted" style="font-size:13px">Công cụ miễn phí & mẹo AI</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#tools">Công cụ</a>
+        <a href="#posts">Bài viết</a>
+        <a href="#about">Giới thiệu</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h1>Tool miễn phí — Nhanh & nhẹ</h1>
+        <p class="lead">Chuyển đổi file, nén ảnh, công cụ văn bản & mẹo AI cho học sinh. Bắt đầu miễn phí ngay.</p>
+        <div style="margin-top:14px" class="tool-list">
+          <div class="tool"><div>Chuyển PDF → Word (link ngoài)</div><a class="btn" href="#" onclick="alert('Một số chức năng cần server. Bạn có thể dùng dịch vụ bên thứ 3 hoặc deploy server sau này.')">Xem</a></div>
+          <div class="tool"><div>Nén ảnh online (client-side)</div><a class="btn" href="#image-tool">Dùng</a></div>
+          <div class="tool"><div>Công cụ văn bản: đếm từ / chuyển chữ hoa</div><a class="btn" href="#text-tool">Dùng</a></div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h2>Quick Start</h2>
+        <p class="muted">Bắt đầu: đăng bài mẹo, chia sẻ lên mạng xã hội, tích hợp Google AdSense khi có traffic.</p>
+        <hr>
+        <h3 style="margin:8px 0">Lợi thế</h3>
+        <ul class="muted" style="padding-left:18px;margin:0">
+          <li>Chi phí 0đ nếu host trên GitHub Pages</li>
+          <li>SEO dễ với nội dung ngắn, rõ ràng</li>
+          <li>Công cụ client-side không cần server</li>
+        </ul>
+      </aside>
+    </section>
+
+    <main>
+      <section>
+        <h2 id="posts">Bài viết & mẹo</h2>
+        <article class="post card">
+          <h3>1. Cách nén ảnh nhanh mà không cần phần mềm</h3>
+          <div class="muted">20 Tháng 9, 2025 · 3 phút đọc</div>
+          <p style="margin-top:8px">Muốn gửi ảnh nhanh trên mạng nhưng file quá nặng? Dùng công cụ nén ảnh ngay trên trình duyệt: upload ảnh, script sẽ giảm kích thước bằng canvas. Chất lượng vẫn tốt cho các mục đích web và chat.</p>
+        </article>
+
+        <article class="post card">
+          <h3>2. Routine học tập dùng AI: Tóm tắt bài trong 5 phút</h3>
+          <div class="muted">18 Tháng 9, 2025 · 4 phút đọc</div>
+          <p style="margin-top:8px">Dùng mẫu prompt hiệu quả cho ChatGPT: nhập đoạn văn, yêu cầu tóm tắt và đề xuất 5 câu hỏi ôn luyện. Kết hợp với flashcards để nhớ lâu hơn.</p>
+        </article>
+
+        <article class="post card">
+          <h3>3. Mẹo dọn dẹp nhanh phòng ngủ 10 phút</h3>
+          <div class="muted">15 Tháng 9, 2025 · 2 phút đọc</div>
+          <p style="margin-top:8px">Chia công việc theo vùng: 3 phút gấp quần áo, 4 phút dọn bàn, 3 phút hút bụi nhẹ. Làm thường xuyên để phòng luôn gọn.</p>
+        </article>
+
+        <hr style="margin:18px 0">
+
+        <div id="text-tool" class="card">
+          <h2>Công cụ văn bản</h2>
+          <label for="txt">Dán văn bản vào đây:</label>
+          <textarea id="txt" placeholder="Dán văn bản...">Ví dụ: Viết một đoạn tóm tắt ngắn gọn về cách học hiệu quả.</textarea>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <button class="btn" onclick="wordCount()">Đếm từ</button>
+            <button class="btn" onclick="toUppercase()">Chữ hoa</button>
+            <button class="btn" onclick="toLowercase()">Chữ thường</button>
+            <button class="btn" onclick="copyText()">Sao chép</button>
+          </div>
+          <p id="result" class="muted" style="margin-top:8px"></p>
+        </div>
+
+        <div id="image-tool" class="card" style="margin-top:12px">
+          <h2>Nén ảnh (client-side)</h2>
+          <label>Chọn ảnh (PNG/JPG):</label>
+          <input type="file" id="imgfile" accept="image/*">
+          <label>Chất lượng (0.1 - 1.0):</label>
+          <input id="quality" type="range" min="0.1" max="1" step="0.05" value="0.8">
+          <div style="margin-top:8px;display:flex;gap:8px">
+            <button class="btn" onclick="compressImage()">Nén ảnh</button>
+            <a id="downloadLink" class="btn" style="background:#334155;display:none">Tải xuống</a>
+          </div>
+          <p id="imgInfo" class="muted" style="margin-top:8px"></p>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card">
+          <h3>About</h3>
+          <p class="muted">MeoVatTools — web thử nghiệm cho học sinh: công cụ nhẹ, mẹo học & bài viết ngắn. Host miễn phí bằng GitHub Pages.</p>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3>Hosting gợi ý</h3>
+          <ol class="muted">
+            <li>GitHub Pages (miễn phí)</li>
+            <li>Netlify / Vercel (miễn phí, dễ deploy)</li>
+            <li>Mua domain quốc tế (Namecheap) khi cần chuyên nghiệp</li>
+          </ol>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3>Ghi chú nhanh</h3>
+          <ul class="muted">
+            <li>Để bật AdSense, bạn cần domain hoặc site đủ traffic</li>
+            <li>PDF convert thường cần server (hoặc API trả phí)</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div class="muted">© 2025 MeoVatTools — Dự án thử nghiệm. Deploy: GitHub Pages / Netlify.</div>
+    </footer>
+  </div>
+
+  <script>
+    // Simple text tools
+    function wordCount(){
+      const txt = document.getElementById('txt').value.trim();
+      if(!txt){document.getElementById('result').innerText='Không có văn bản.';return}
+      const words = txt.split(/\s+/).filter(Boolean).length;
+      document.getElementById('result').innerText = 'Số từ: ' + words;
+    }
+    function toUppercase(){ const el = document.getElementById('txt'); el.value = el.value.toUpperCase(); }
+    function toLowercase(){ const el = document.getElementById('txt'); el.value = el.value.toLowerCase(); }
+    function copyText(){ navigator.clipboard.writeText(document.getElementById('txt').value).then(()=>{ alert('Đã sao chép'); }) }
+
+    // Image compression client-side using canvas
+    async function compressImage(){
+      const f = document.getElementById('imgfile').files[0];
+      if(!f){ alert('Chọn ảnh trước'); return }
+      const quality = parseFloat(document.getElementById('quality').value);
+      const img = new Image();
+      const url = URL.createObjectURL(f);
+      img.src = url;
+      img.onload = ()=>{
+        const canvas = document.createElement('canvas');
+        const ctx = canvas.getContext('2d');
+        const maxW = 1600; // limit width
+        let w = img.width; let h = img.height;
+        if(w>maxW){ h = Math.round(h * maxW / w); w = maxW }
+        canvas.width = w; canvas.height = h;
+        ctx.drawImage(img,0,0,w,h);
+        canvas.toBlob(function(blob){
+          const sizeKB = Math.round(blob.size/1024);
+          document.getElementById('imgInfo').innerText = 'Kích thước sau nén: ' + sizeKB + ' KB';
+          const dl = document.getElementById('downloadLink');
+          dl.href = URL.createObjectURL(blob);
+          dl.download = 'compressed.jpg';
+          dl.style.display = 'inline-block';
+        }, 'image/jpeg', quality);
+      }
+    }
+
+    // Deployment helper: show quick instructions in console
+    console.log('\nMeoVatTools - hướng dẫn nhanh deploy:\n1) Tạo repo public trên GitHub.\n2) Thêm file index.html (nội dung này).\n3) Vào Settings -> Pages -> chọn branch main -> Save.\n4) Site sẽ live tại https://username.github.io/repo-name in a few minutes.\n\nBạn có thể đổi domain trong Settings -> Pages -> Custom domain.');
+  </script>
+
+  <!--
+    Ghi chú cho bạn:
+    - Đây là 1 web tĩnh (HTML/CSS/JS) phù hợp host trên GitHub Pages / Netlify.
+    - Một số chức năng như "Chuyển PDF -> Word" cần server-side (hoặc API). Để tích hợp:
+       + Dùng dịch vụ bên thứ 3 (ví dụ một API convert) hoặc
+       + Deploy 1 server nhỏ (Node.js) để xử lý PDF.
+    - Khi muốn bật Google AdSense, thay phần <head> bằng code AdSense do Google cung cấp.
+
+    Hướng dẫn nhanh deploy lên GitHub Pages:
+    1. Tạo GitHub account (github.com). 2. Tạo repo public. 3. Upload file này đặt tên index.html.
+    4. Vào Settings > Pages > chọn branch main > Save. 5. Chờ site live.
+  -->
+</body>
+</html>
